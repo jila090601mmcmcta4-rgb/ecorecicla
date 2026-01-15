@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+<div class="contenedor">
+<h2>Perfil</h2>
+<form method="POST">
+<input name="nombre" placeholder="Nombre completo" required>
+<select name="rol">
+<option>Alumno</option>
+<option>Maestro</option>
+</select>
+<div class="fila">
+<input name="turno" placeholder="Turno">
+<input name="grupo" placeholder="Grupo">
+</div>
+<button>Guardar</button>
+</form>
+</div>
+</body>
+</html>

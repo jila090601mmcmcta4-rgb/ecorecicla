@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+
+<div class="contenedor">
+    <h2> EcoRecicla</h2>
+
+    <form method="POST">
+        <input type="email" name="correo" placeholder="Correo" required>
+        <input type="password" name="contraseña" placeholder="Contraseña" required>
+        <button type="submit">Registrarse</button>
+    </form>
+
+    <p>{{ mensaje }}</p>
+    <a href="{{ url_for('login') }}">¿Ya tienes cuenta? Inicia sesión</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+body {
+    background: #e8f5e9;
+    font-family: Arial;
+}
+
+.contenedor {
+    width: 600px;
+    margin: 60px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+h2 {
+    text-align: center;
+    color: #2e7d32;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+button {
+    background: #4caf50;
+    color: white;
+    border: none;
+}
+
+.fila {
+    display: flex;
+    gap: 10px;
+}
